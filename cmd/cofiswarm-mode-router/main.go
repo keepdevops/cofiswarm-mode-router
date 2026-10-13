@@ -1,7 +1,6 @@
 package main
 
 import (
-	"github.com/keepdevops/cofiswarm-mode-router/internal/xdgpath"
 	"context"
 	"flag"
 	"log"
@@ -12,6 +11,7 @@ import (
 	"time"
 
 	"github.com/keepdevops/cofiswarm-mode-router/internal/bus"
+	"github.com/keepdevops/cofiswarm-mode-router/internal/xdgpath"
 	"github.com/keepdevops/cofiswarm-mode-sdk/pkg/mode"
 	"github.com/keepdevops/cofiswarm-observer-sdk/pkg/buspresence"
 	"github.com/keepdevops/cofiswarm-observer-sdk/pkg/servicecomponent"
